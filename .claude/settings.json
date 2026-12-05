@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|write_to_file|replace_in_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "E:/__electric/__workspace/coding/wifi_bt/Tasmota/.claude/hooks/readonly-guard.cmd",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "E:/__electric/__workspace/coding/wifi_bt/Tasmota/.claude/hooks/inject-rules.cmd",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

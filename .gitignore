@@ -69,3 +69,11 @@ tasmota-qemu
 # Local ESP-IDF build files, not tracked
 /sdkconfig.defaults
 /CMakeLists.txt
+# >>> mcu-ai managed — 链接生成物，不入库 >>>
+/mcu_ai_menu.ps1
+.claude/skills/
+.claude/agents/
+.claude/commands/
+**/.codebuddy/
+# <<< mcu-ai managed <<<
+settings.json.bak*
